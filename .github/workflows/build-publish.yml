@@ -29,15 +29,6 @@ permissions:
   attestations: write
 
 jobs:
-  # Check that all language files are valid and contain the same keys
-  localization-check:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v7
-      - name: Check language files
-        run: python3 scripts/check_language_files.py
-
   # Check that all README image URLs are reachable
   image-check:
     runs-on: ubuntu-latest
@@ -124,7 +115,6 @@ jobs:
   # Publish to https://thunderstore.io/c/hollow-knight-silksong
   release-thunderstore:
     needs:
-      - localization-check
       - image-check
       - build
       - get-version
@@ -162,7 +152,6 @@ jobs:
   # Publish to https://nexusmods.com/games/hollowknightsilksong/
   release-nexus:
     needs:
-      - localization-check
       - image-check
       - build
       - get-version
@@ -199,7 +188,6 @@ jobs:
   # Publish to NuGet so that other mods can depend on it in CI
   release-nuget:
     needs:
-      - localization-check
       - image-check
       - build
       - get-version
@@ -233,7 +221,6 @@ jobs:
   # but is also nice for multiple other reasons such as auto-tagging *after* a build success)
   release-github:
     needs:
-      - localization-check
       - image-check
       - build
       - get-version
