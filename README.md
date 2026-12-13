@@ -32,3 +32,8 @@ This mod should be compatible with the mod management tool of your choice. If an
 ### Manual installation
 
 Drop the downloaded and extracted files into your game folder's `Bepinex/plugins` folder.
+
+
+<!-- ==================== Links ==================== -->
+
+[BepInEx]: https://thunderstore.io/c/hollow-knight-silksong/p/silksong_modding/BepInExPack_Silksong/

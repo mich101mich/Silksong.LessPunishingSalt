@@ -200,6 +200,7 @@ jobs:
   release-nuget:
     needs:
       - image-check
+      - thunderstore-check
       - build
       - get-version
       - secret-check
