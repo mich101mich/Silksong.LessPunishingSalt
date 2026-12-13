@@ -14,6 +14,8 @@ I consider that far too punishing, and this mod aims to make it more manageable.
 
 Replaces the instant death effect of "Salt" with the same continuous rapid damage used for the "Frost" effect.
 
+Note that this effect is much faster than the Frost timer to keep it somewhat balanced.
+
 That's all. Timing and visual indicators for the "Salt" effect remain unchanged. You just get a few more seconds to run
 to safety (or save & quit if you are _that_ kind of person. I won't judge).
 
