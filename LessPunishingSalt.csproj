@@ -35,8 +35,9 @@
   <ItemGroup Condition=" '$(DesignTimeBuild)' != 'true' ">
     <PackageReference Include="BepInEx.Core" Version="5.4.21" />
     <PackageReference Include="HarmonyX" Version="2.9.0" />
+    <PackageReference Include="Silksong.GameLibs" Version="1.2.0-silksong1.1.33339" />
     <PackageReference Include="UnityEngine.Modules" Version="6000.0.50" IncludeAssets="compile" />
-    <PackageReference Include="Silksong.GameLibs" Version="*-*" PrivateAssets="all" />
+    <!-- <PackageReference Include="Silksong.GameLibs" Version="1.2.0-silksong1.1.33339" PrivateAssets="all" /> -->
   </ItemGroup>
 
   <!-- For your IDE: Use the decompiled source code as project references to enable features like "Go to definition" -->

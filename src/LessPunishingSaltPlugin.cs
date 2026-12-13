@@ -1,7 +1,6 @@
 using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
-using LessPunishingSalt.UI;
 using System.Collections.Generic;
 
 namespace LessPunishingSalt;
