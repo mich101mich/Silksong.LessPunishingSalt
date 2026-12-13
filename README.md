@@ -19,6 +19,8 @@ Note that this effect is much faster than the Frost timer to keep it somewhat ba
 That's all. Timing and visual indicators for the "Salt" effect remain unchanged. You just get a few more seconds to run
 to safety (or save & quit if you are _that_ kind of person. I won't judge).
 
+![Video showcasing how the Salt effect slowly deals damage][taking_damage.gif]
+
 ## Dependencies
 
 - [BepInEx]
@@ -37,3 +39,6 @@ Drop the downloaded and extracted files into your game folder's `Bepinex/plugins
 <!-- ==================== Links ==================== -->
 
 [BepInEx]: https://thunderstore.io/c/hollow-knight-silksong/p/silksong_modding/BepInExPack_Silksong/
+
+<!-- ==================== Images ==================== -->
+[taking_damage.gif]: https://github.com/mich101mich/Silksong.LessPunishingSalt/blob/dev/assets/taking_damage.gif?raw=true
