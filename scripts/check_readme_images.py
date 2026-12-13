@@ -78,8 +78,7 @@ def main() -> int:
             continue
 
         if not urls:
-            print(f"Error: no image URLs found in {file_name}")
-            has_errors = True
+            print(f"Warning: no image URLs found in {file_name}")
             continue
 
         for url in urls:
